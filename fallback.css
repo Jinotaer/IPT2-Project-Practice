@@ -1,0 +1,47 @@
+/* Fallback CSS in case Tailwind CDN doesn't load */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f9fafb;
+}
+
+/* Basic responsive layout fallback */
+@media (min-width: 1024px) {
+    .lg\:flex-row {
+        flex-direction: row;
+    }
+    
+    .lg\:w-1/2 {
+        width: 50%;
+    }
+    
+    .lg\:py-32 {
+        padding-top: 8rem;
+        padding-bottom: 8rem;
+    }
+    
+    .lg\:ml-12 {
+        margin-left: 3rem;
+    }
+}
+
+/* Basic button and form styling */
+button {
+    cursor: pointer;
+}
+
+input:focus {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+}
+
+/* Ensure images are responsive */
+img {
+    max-width: 100%;
+    height: auto;
+} 
